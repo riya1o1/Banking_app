@@ -1,0 +1,7 @@
+Savings Account minimum balance is ₹1000. Customers must maintain this balance to avoid penalties.
+
+Home Loan interest rate starts from 8.5 percent depending on tenure and eligibility.
+
+Credit Card annual fee is ₹500. Additional charges may apply for late payments.
+
+ATM withdrawal rules: First 5 transactions are free every month. After that, charges will be applied.
